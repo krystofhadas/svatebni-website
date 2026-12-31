@@ -1,0 +1,93 @@
+// Czech translations of the page, keyed by data-i18n. English is the text in index.html.
+// Values may contain HTML (placeholders keep their <span class="tbd">).
+const PAGE_CS = {
+  "nav.story": "Náš příběh",
+  "nav.day": "Svatební den",
+  "nav.stay": "Ubytování",
+  "nav.faq": "Časté dotazy",
+  "nav.rsvp": "Účast",
+
+  "hero.eyebrow": "Bereme se",
+  "hero.meta": "29. května 2027 · Donatův mlýn",
+  "hero.cta": "Přijdete?",
+
+  "story.title": "Náš příběh",
+  "story.text": '<span class="tbd">Pár vět o tom, jak jsme se poznali, o zásnubách a proč se tolik těšíme na oslavu s vámi.</span>',
+
+  "day.title": "Svatební den",
+  "day.when": "Kdy",
+  "day.date": "Sobota 29. května 2027",
+  "day.arrival": 'Příjezd hostů ve <span class="tbd">14:00</span>',
+  "day.where": "Kde",
+  "day.address": '<span class="tbd">Celá adresa</span>',
+  "day.map": "Otevřít v Google Mapách",
+  "day.dress": "Dress code",
+  "day.dressText": '<span class="tbd">např. letní elegance</span>',
+  "day.schedule": "Harmonogram",
+  "day.s1": "Příjezd hostů",
+  "day.s2": "Obřad",
+  "day.s3": "Přípitek a focení",
+  "day.s4": "Večeře",
+  "day.s5": "První tanec a zábava",
+  "day.travel": "Jak se k nám dostat",
+  "day.travelText": '<span class="tbd">Cesta, parkování, veřejná doprava nebo svoz.</span>',
+
+  "stay.title": "Ubytování",
+  "stay.text": '<span class="tbd">Ubytování přímo na místě nebo poblíž, jak si ho zarezervovat a kolik stojí.</span>',
+
+  "faq.title": "Časté dotazy",
+  "faq.q1": "Můžu přijít s doprovodem?",
+  "faq.q2": "Můžu vzít děti?",
+  "faq.q3": "Co svatební dary?",
+  "faq.q4": "Můžu během obřadu fotit?",
+  "faq.q5": "Do kdy mám potvrdit účast?",
+  "faq.answer": '<span class="tbd">Odpověď</span>',
+  "faq.a5": 'Odpovězte nám prosím do <span class="tbd">data</span>.',
+
+  "rsvp.title": "Potvrzení účasti",
+  "rsvp.lead": 'Dejte nám prosím vědět do <span class="tbd">data</span>.',
+  "rsvp.name": "Vaše jméno",
+  "rsvp.attending": "Přijdete?",
+  "rsvp.yes": "Rádi přijdeme",
+  "rsvp.no": "Bohužel nemůžeme",
+  "rsvp.guests": "Počet hostů (včetně vás)",
+  "rsvp.diet": "Stravovací omezení",
+  "rsvp.message": "Vzkaz pro nás",
+  "rsvp.submit": "Odeslat odpověď",
+
+  "footer.contact": 'Máte dotaz? Napište nám na <span class="tbd">e-mail</span> nebo zavolejte na <span class="tbd">telefon</span>.',
+};
+
+// Messages set from JavaScript (countdown, form status), in both languages.
+const MESSAGES = {
+  en: {
+    countdown: (n) => `${n} days to go`,
+    tomorrow: "Tomorrow!",
+    today: "Today's the day!",
+    missingFields: "Please fill in your name and whether you'll attend.",
+    missingCode: "Please open the site using the personal link from your invitation.",
+    notConnected: "The RSVP form isn't connected yet. Please check back soon.",
+    sending: "Sending…",
+    saved: "Thank you! Your reply has been saved.",
+    updated: "Thank you! Your earlier reply has been updated.",
+    unknownCode: "We couldn't find your invitation code. Please use the link from your invitation.",
+    tooManyGuests: (n) => `Your invitation is for up to ${n} ${n === 1 ? "guest" : "guests"}.`,
+    failed: "Something went wrong. Please try again.",
+    offline: "Couldn't send your reply. Please check your connection and try again.",
+  },
+  cs: {
+    countdown: (n) => `Zbývá ${n} ${n >= 5 ? "dní" : "dny"}`,
+    tomorrow: "Už zítra!",
+    today: "Dnes je ten den!",
+    missingFields: "Vyplňte prosím své jméno a jestli přijdete.",
+    missingCode: "Otevřete prosím stránku přes osobní odkaz z pozvánky.",
+    notConnected: "Formulář zatím není propojený. Zkuste to prosím později.",
+    sending: "Odesílám…",
+    saved: "Děkujeme! Vaši odpověď jsme uložili.",
+    updated: "Děkujeme! Vaši předchozí odpověď jsme aktualizovali.",
+    unknownCode: "Kód vaší pozvánky jsme nenašli. Použijte prosím odkaz z pozvánky.",
+    tooManyGuests: (n) => `Vaše pozvánka platí nejvýše pro ${n} ${n === 1 ? "osobu" : n <= 4 ? "osoby" : "osob"}.`,
+    failed: "Něco se pokazilo. Zkuste to prosím znovu.",
+    offline: "Odpověď se nepodařilo odeslat. Zkontrolujte připojení a zkuste to znovu.",
+  },
+};

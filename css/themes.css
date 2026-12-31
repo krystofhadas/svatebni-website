@@ -1,0 +1,71 @@
+/*
+ * Look of the site. Everything visual that's meant to change lives here.
+ * Pick the active theme with data-theme on <html> in index.html,
+ * or preview one without editing anything via ?theme=<name> in the URL.
+ * Fonts for every theme are loaded in index.html; drop the unused ones once a theme is chosen.
+ */
+
+/* Sage: soft green and gold on ivory, romantic serif.
+   (Not Cormorant: its š puts the háček in the wrong place.) */
+:root,
+[data-theme="sage"] {
+  --bg: #faf7f2;
+  --bg-alt: #f1ebe1;
+  --surface: #ffffff;
+  --text: #2f2a25;
+  --muted: #6f665c;
+  --line: #d8cfc2;
+  --accent: #5f6c4f;
+  --accent-soft: #7d8b6a;
+  --highlight: #b49a6a;
+  --on-accent: #ffffff;
+  --footer-bg: #2f2a25;
+  --footer-text: #f1ebe1;
+
+  --font-display: "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --display-weight: 400;
+  --radius: 0;
+}
+
+/* Terracotta: warm red and blush, nods to bobankovic.cz. */
+[data-theme="terracotta"] {
+  --bg: #fbf5f0;
+  --bg-alt: #f3e4da;
+  --surface: #ffffff;
+  --text: #3a2622;
+  --muted: #7a625b;
+  --line: #e2cfc4;
+  --accent: #a4472f;
+  --accent-soft: #c26a51;
+  --highlight: #c98f6b;
+  --on-accent: #ffffff;
+  --footer-bg: #4a2a22;
+  --footer-text: #f3e4da;
+
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "Mulish", "Helvetica Neue", Arial, sans-serif;
+  --display-weight: 400;
+  --radius: 999px;
+}
+
+/* Classic: black, white and navy, editorial and formal. */
+[data-theme="classic"] {
+  --bg: #ffffff;
+  --bg-alt: #f3f4f6;
+  --surface: #ffffff;
+  --text: #111418;
+  --muted: #5b6270;
+  --line: #d9dce1;
+  --accent: #1f2f4d;
+  --accent-soft: #3c5079;
+  --highlight: #9b8a5a;
+  --on-accent: #ffffff;
+  --footer-bg: #111418;
+  --footer-text: #f3f4f6;
+
+  --font-display: "Bodoni Moda", Didot, Georgia, serif;
+  --font-body: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --display-weight: 400;
+  --radius: 2px;
+}

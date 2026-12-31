@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Irena &amp; Kryštof · 29. 5. 2027</title>
+  <meta name="description" content="Irena &amp; Kryštof · 29. 5. 2027 · Donatův mlýn">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Fonts for all themes in css/themes.css; trim to the chosen theme's fonts before launch. -->
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Mulish:wght@300;400;500&family=Bodoni+Moda:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!--
+    English text lives here; Czech translations are in js/i18n.js under the same data-i18n key.
+    Placeholders are wrapped in <span class="tbd"> and listed in CLAUDE.md under "Placeholders".
+  -->
+
+  <nav class="nav">
+    <a href="#home" class="nav__brand">I &amp; K</a>
+    <ul class="nav__links">
+      <li><a href="#story" data-i18n="nav.story">Our story</a></li>
+      <li><a href="#day" data-i18n="nav.day">The day</a></li>
+      <li><a href="#stay" data-i18n="nav.stay">Stay</a></li>
+      <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+      <li><a href="#rsvp" class="nav__cta" data-i18n="nav.rsvp">RSVP</a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="cs">CZ</button>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <img class="hero__photo" src="img/hero.jpg" alt="Irena &amp; Kryštof" width="1200" height="600">
+    <div class="hero__inner">
+      <p class="eyebrow" data-i18n="hero.eyebrow">We're getting married</p>
+      <h1 class="hero__names">Irena <span class="amp">&amp;</span> Kryštof</h1>
+      <p class="hero__meta" data-i18n="hero.meta">29 May 2027 · Donatův mlýn</p>
+      <p class="countdown" id="countdown" aria-live="polite"></p>
+      <a href="#rsvp" class="button" data-i18n="hero.cta">Will you join us?</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="story" class="section">
+      <h2 data-i18n="story.title">Our story</h2>
+      <p class="lead" data-i18n="story.text"><span class="tbd">A few sentences about how we met, the proposal, and why we can't wait to celebrate with everyone.</span></p>
+    </section>
+
+    <section id="day" class="section section--tinted">
+      <h2 data-i18n="day.title">The day</h2>
+      <div class="cards">
+        <article class="card">
+          <h3 data-i18n="day.when">When</h3>
+          <p data-i18n="day.date">Saturday, 29 May 2027</p>
+          <p data-i18n="day.arrival">Guests arrive at <span class="tbd">14:00</span></p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="day.where">Where</h3>
+          <p>Donatův mlýn</p>
+          <p data-i18n="day.address"><span class="tbd">Full address</span></p>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Donat%C5%AFv%20ml%C3%BDn" target="_blank" rel="noopener" data-i18n="day.map">Open in Google Maps</a></p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="day.dress">Dress code</h3>
+          <p data-i18n="day.dressText"><span class="tbd">e.g. Garden formal</span></p>
+        </article>
+      </div>
+
+      <h3 class="subhead" data-i18n="day.schedule">Schedule</h3>
+      <ol class="timeline">
+        <li><time class="tbd">14:00</time><span class="tbd" data-i18n="day.s1">Guests arrive</span></li>
+        <li><time class="tbd">15:00</time><span class="tbd" data-i18n="day.s2">Ceremony</span></li>
+        <li><time class="tbd">16:00</time><span class="tbd" data-i18n="day.s3">Toast &amp; photos</span></li>
+        <li><time class="tbd">18:00</time><span class="tbd" data-i18n="day.s4">Dinner</span></li>
+        <li><time class="tbd">20:00</time><span class="tbd" data-i18n="day.s5">First dance &amp; party</span></li>
+      </ol>
+
+      <h3 class="subhead" data-i18n="day.travel">Getting there</h3>
+      <p data-i18n="day.travelText"><span class="tbd">Directions, parking, public transport, or a shuttle.</span></p>
+    </section>
+
+    <section id="stay" class="section">
+      <h2 data-i18n="stay.title">Stay</h2>
+      <p data-i18n="stay.text"><span class="tbd">Accommodation at the venue or nearby, booking instructions, and prices.</span></p>
+    </section>
+
+    <section id="faq" class="section section--tinted">
+      <h2 data-i18n="faq.title">FAQ</h2>
+      <details>
+        <summary data-i18n="faq.q1">Can I bring a plus-one?</summary>
+        <p data-i18n="faq.answer"><span class="tbd">Answer</span></p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q2">Are children welcome?</summary>
+        <p data-i18n="faq.answer"><span class="tbd">Answer</span></p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q3">What about gifts?</summary>
+        <p data-i18n="faq.answer"><span class="tbd">Answer</span></p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q4">Can I take photos during the ceremony?</summary>
+        <p data-i18n="faq.answer"><span class="tbd">Answer</span></p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q5">When should I RSVP by?</summary>
+        <p data-i18n="faq.a5">Please reply by <span class="tbd">date</span>.</p>
+      </details>
+    </section>
+
+    <section id="rsvp" class="section">
+      <h2 data-i18n="rsvp.title">RSVP</h2>
+      <p class="lead" data-i18n="rsvp.lead">Please reply by <span class="tbd">date</span>.</p>
+
+      <!-- Placeholder fields; the final form will be specified later. -->
+      <form id="rsvp-form" class="form" novalidate>
+        <input type="hidden" name="code" id="rsvp-code">
+
+        <label><span data-i18n="rsvp.name">Your name</span>
+          <input type="text" name="name" required autocomplete="name">
+        </label>
+
+        <fieldset>
+          <legend data-i18n="rsvp.attending">Will you attend?</legend>
+          <label class="choice"><input type="radio" name="attending" value="yes" required> <span data-i18n="rsvp.yes">Joyfully accept</span></label>
+          <label class="choice"><input type="radio" name="attending" value="no"> <span data-i18n="rsvp.no">Regretfully decline</span></label>
+        </fieldset>
+
+        <label><span data-i18n="rsvp.guests">Number of guests (including you)</span>
+          <input type="number" name="guests" min="1" max="10" value="1">
+        </label>
+
+        <label><span data-i18n="rsvp.diet">Dietary requirements</span>
+          <input type="text" name="diet">
+        </label>
+
+        <label><span data-i18n="rsvp.message">Message for us</span>
+          <textarea name="message" rows="3"></textarea>
+        </label>
+
+        <button type="submit" class="button" data-i18n="rsvp.submit">Send reply</button>
+        <p class="form__status" id="rsvp-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer.contact">Questions? Write to us at <span class="tbd">email</span> or call <span class="tbd">phone</span>.</p>
+    <p class="footer__sign">Irena &amp; Kryštof · 29. 5. 2027</p>
+  </footer>
+
+  <!-- Theme switcher for previewing looks; hidden on the live domain. -->
+  <div class="theme-picker" id="theme-picker" hidden>
+    <span>Theme:</span>
+    <button type="button" data-pick="sage">Sage</button>
+    <button type="button" data-pick="terracotta">Terracotta</button>
+    <button type="button" data-pick="classic">Classic</button>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
