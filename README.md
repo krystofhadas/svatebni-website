@@ -1,1 +1,1 @@
-wedding website with invitation form
+wedding website with invitation form and wedding info
