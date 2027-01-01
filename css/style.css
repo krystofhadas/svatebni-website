@@ -142,6 +142,10 @@ a { color: var(--accent); }
 }
 .card { background: var(--bg); padding: 2rem 1.5rem; text-align: center; }
 .card p { margin: 0.25rem 0; }
+.section:not(.section--tinted) .card { background: var(--bg-alt); }
+.card--text { text-align: left; }
+.card--text h3 { text-align: center; }
+.card--text p { margin: 0.5rem 0; }
 
 .timeline { list-style: none; padding: 0; max-width: 28rem; }
 .timeline li {
@@ -152,6 +156,10 @@ a { color: var(--accent); }
   border-bottom: 1px solid var(--line);
 }
 .timeline time { font: 600 1.25rem var(--font-display); color: var(--accent); }
+
+.facts { padding-left: 1.25rem; }
+.facts li { margin: 0.25rem 0; }
+.facts li::marker { color: var(--highlight); }
 
 details {
   max-width: 40rem;

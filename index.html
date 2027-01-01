@@ -85,7 +85,23 @@
 
     <section id="stay" class="section">
       <h2 data-i18n="stay.title">Stay</h2>
-      <p data-i18n="stay.text"><span class="tbd">Accommodation at the venue or nearby, booking instructions, and prices.</span></p>
+
+      <div class="cards">
+        <article class="card card--text">
+          <h3 data-i18n="stay.rooms">Rooms</h3>
+          <p data-i18n="stay.text"><span class="tbd">Accommodation at the venue or nearby, booking instructions, and prices.</span></p>
+        </article>
+        <article class="card card--text">
+          <h3 data-i18n="stay.tent">Sleeping in a tent</h3>
+          <p data-i18n="stay.tentText">Want to spend the night under the stars? Bring a tent and pitch it <span class="tbd">where at the venue</span>.</p>
+          <ul class="facts">
+            <li data-i18n="stay.tentPrice">Price: <span class="tbd">free / CZK per person</span></li>
+            <li data-i18n="stay.tentFacilities">Facilities: <span class="tbd">toilets, showers, electricity</span></li>
+            <li data-i18n="stay.tentBring">Bring: tent, sleeping bag, mat and a torch</li>
+          </ul>
+          <p data-i18n="stay.tentRsvp">Let us know in the <a href="#rsvp">RSVP form</a> if you plan to camp.</p>
+        </article>
+      </div>
     </section>
 
     <section id="faq" class="section section--tinted">
@@ -133,6 +149,8 @@
         <label><span data-i18n="rsvp.guests">Number of guests (including you)</span>
           <input type="number" name="guests" min="1" max="10" value="1">
         </label>
+
+        <label class="choice"><input type="checkbox" name="tent" value="yes"> <span data-i18n="rsvp.tent">I'd like to sleep in a tent</span></label>
 
         <label><span data-i18n="rsvp.diet">Dietary requirements</span>
           <input type="text" name="diet">

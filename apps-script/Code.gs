@@ -11,7 +11,7 @@
 const GUESTS_SHEET = "Guests";
 const RESPONSES_SHEET = "Responses";
 // TODO: keep in sync with the final form fields in index.html.
-const FIELDS = ["name", "attending", "guests", "diet", "message"];
+const FIELDS = ["name", "attending", "guests", "tent", "diet", "message"];
 
 function doPost(e) {
   const lock = LockService.getScriptLock();

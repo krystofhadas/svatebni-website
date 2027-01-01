@@ -2,6 +2,9 @@
 
 Wedding invitation site for **Irena & Kryštof**, **29 May 2027, Donatův mlýn**, with an RSVP form. English and Czech.
 
+## Rules
+- **Never commit or push.** The user handles all git commits and pushes themselves. Leave changes in the working tree.
+
 ## Stack
 - One-page static site: `index.html`, `css/themes.css`, `css/style.css`, `js/i18n.js`, `js/main.js`, `img/`. No build step, no framework, no Python.
 - Hosting: GitHub Pages from `main` (repo `krystofhadas/svatebni-website`) on **hadasovi.cz** (`CNAME` file). Not live yet: domain needs registering, DNS pointing at GitHub, and Pages enabling.
@@ -41,12 +44,13 @@ Wedding invitation site for **Irena & Kryštof**, **29 May 2027, Donatův mlýn*
 - Arrival time, full schedule, ceremony time (also `WEDDING_DATE` in `js/main.js`)
 - Venue full address, directions, parking/transport
 - Dress code
-- Accommodation
+- Accommodation (rooms)
+- Tent camping: where to pitch, price, facilities
 - FAQ answers: plus-ones, children, gifts, photos
 - RSVP deadline
 - Contact email and phone (footer)
 - Hero photo: `img/hero.jpg` is a wide 2:1 crop (faces centred) of a garden photo, shown as a short banner (max ~42vh) with the names below. Not overlaid: text would cover the faces
-- RSVP form fields (current ones are placeholders: name, attending, guest count, diet, message)
+- RSVP form fields (current ones are placeholders: name, attending, guest count, tent, diet, message)
 
 ## Open decisions
 - Visual references: bobankovic.cz, alexandbailey2024.com, dandelionsandgrace.fr, whitemagnoliabridal.com. Still need to ask what specifically is liked about each.

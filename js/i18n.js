@@ -33,7 +33,15 @@ const PAGE_CS = {
   "day.travelText": '<span class="tbd">Cesta, parkování, veřejná doprava nebo svoz.</span>',
 
   "stay.title": "Ubytování",
+  "stay.rooms": "Pokoje",
   "stay.text": '<span class="tbd">Ubytování přímo na místě nebo poblíž, jak si ho zarezervovat a kolik stojí.</span>',
+
+  "stay.tent": "Spaní ve stanu",
+  "stay.tentText": 'Chcete strávit noc pod širým nebem? Vezměte si stan a postavte ho <span class="tbd">kde v areálu</span>.',
+  "stay.tentPrice": 'Cena: <span class="tbd">zdarma / Kč za osobu</span>',
+  "stay.tentFacilities": 'Zázemí: <span class="tbd">toalety, sprchy, elektřina</span>',
+  "stay.tentBring": "S sebou: stan, spacák, karimatku a baterku",
+  "stay.tentRsvp": 'Pokud plánujete spát ve stanu, dejte nám vědět ve <a href="#rsvp">formuláři</a>.',
 
   "faq.title": "Časté dotazy",
   "faq.q1": "Můžu přijít s doprovodem?",
@@ -51,6 +59,7 @@ const PAGE_CS = {
   "rsvp.yes": "Rádi přijdeme",
   "rsvp.no": "Bohužel nemůžeme",
   "rsvp.guests": "Počet hostů (včetně vás)",
+  "rsvp.tent": "Chci spát ve stanu",
   "rsvp.diet": "Stravovací omezení",
   "rsvp.message": "Vzkaz pro nás",
   "rsvp.submit": "Odeslat odpověď",
